@@ -297,6 +297,16 @@
       ]
     },
     {
+      "id": "video-ai",
+      "group": "Vizualizare",
+      "groupEn": "Visualization",
+      "label": "Fac o animație scurtă sau un video cu AI",
+      "labelEn": "Make a short animation or video with AI",
+      "steps": [
+        "video-ai"
+      ]
+    },
+    {
       "id": "bibliografie",
       "group": "Cercetare și automatizare",
       "groupEn": "Research and automation",
@@ -539,10 +549,11 @@
       "order": 65,
       "title": "Generează sau editează imagini cu AI",
       "titleEn": "Generate or edit images with AI",
-      "text": "În ArtCraft pornești de la o schiță, o randare sau o fotografie și descrii ce să schimbe. Bun pentru variante rapide de atmosferă și materiale.",
-      "textEn": "In ArtCraft you start from a sketch, render or photo and describe what to change. Good for quick variations of mood and materials.",
+      "text": "În ArtCraft pornești de la o schiță, o randare sau o fotografie și descrii ce să schimbe. Bun pentru variante rapide de atmosferă și materiale. Pallaidium face același lucru în Blender, cu modele rulate local.",
+      "textEn": "In ArtCraft you start from a sketch, render or photo and describe what to change. Good for quick variations of mood and materials. Pallaidium does the same inside Blender, with locally run models.",
       "software": [
-        "ArtCraft"
+        "ArtCraft",
+        "Pallaidium"
       ],
       "in": [
         "PNG",
@@ -1034,6 +1045,25 @@
         "PDF",
         "SVG",
         "DXF"
+      ]
+    },
+    {
+      "id": "video-ai",
+      "order": 67,
+      "title": "Fă o animație scurtă cu AI",
+      "titleEn": "Make a short AI animation",
+      "text": "Pornești de la o randare sau o imagine și generezi câteva secunde de mișcare (cameră, lumină, oameni), plus sunet. Pallaidium o face local în Blender, pe o placă NVIDIA; ArtCraft, prin servicii online.",
+      "textEn": "Start from a render or an image and generate a few seconds of motion (camera, light, people), plus sound. Pallaidium does it locally in Blender on an NVIDIA card; ArtCraft through online services.",
+      "software": [
+        "Pallaidium",
+        "ArtCraft"
+      ],
+      "in": [
+        "PNG",
+        "JPG"
+      ],
+      "out": [
+        "MP4"
       ]
     }
   ]

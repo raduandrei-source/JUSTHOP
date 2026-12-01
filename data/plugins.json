@@ -74,6 +74,29 @@
         "note": "Proiect C++ mare (~1.900 de fișiere sursă), verificat țintit, nu integral. Ce face pe rețea: descarcă la cerere modele AI de pe HuggingFace / ModelScope prin curl, cu verificare SHA-256; în timpul antrenării pornește un viewer web pe un port deschis și în rețeaua locală (doar citire, rute fixe). Nu am găsit verificări de update, raportări sau comenzi ascunse. Licență GPL-3.0, autor activ, peste 2.400 de stele, commituri zilnice. Binarele din Releases nu pot fi comparate cu sursa.",
         "noteEn": "Large C++ project (~1,900 source files), reviewed selectively, not in full. Network use: downloads AI models on demand from HuggingFace / ModelScope via curl, with SHA-256 checks; during training it starts a web viewer on a port open to the local network (read-only, fixed routes). No update checks, reporting or hidden commands found. GPL-3.0 license, active author, over 2,400 stars, daily commits. The Releases binaries cannot be matched against the source."
       }
+    },
+    {
+      "n": 4,
+      "title": "Pallaidium",
+      "url": "https://github.com/tin2tin/Pallaidium",
+      "cats": [
+        "VIZ",
+        "AI"
+      ],
+      "software": [
+        "Blender"
+      ],
+      "author": "tin2tin",
+      "license": "GPL-3.0",
+      "desc": "Addon de Blender care transformă editorul video (VSE) într-un mic studio de AI generativ: imagini, video, voce, muzică și sunete din text sau din imagini, cu modele open source rulate local (FLUX, Qwen-Image, LTX, Wan) sau, opțional, prin servicii online. Pentru arhitectură e util la variante de atmosferă, animații scurte de prezentare și sonorizare. Cere Windows, placă NVIDIA cu 6–16 GB VRAM și zeci de GB de spațiu pentru modele.",
+      "descEn": "A Blender add-on that turns the Video Sequence Editor into a small generative-AI studio: images, video, voice, music and sound from text or images, with open-source models run locally (FLUX, Qwen-Image, LTX, Wan) or, optionally, through online services. For architecture it helps with mood variations, short presentation animations and sound. Needs Windows, an NVIDIA card with 6–16 GB VRAM and tens of GB of disk space for models.",
+      "added": "2026-12-01",
+      "status": "netestat",
+      "security": {
+        "result": "atentie",
+        "note": "Verificat originalul tin2tin/Pallaidium (linkul primit, sikkgit/Pallaidium, e un fork identic cu o versiune din martie 2024, rămas cu 454 de commituri în urmă). Nu are cod ascuns și nu trimite date nicăieri în afara serviciilor alese de tine. Atenție însă: butonul Install Dependencies instalează câteva sute de pachete Python, unele direct din repo-uri GitHub fără versiune fixată, iar 11 modele se încarcă cu trust_remote_code, adică rulează cod din repo-urile de pe HuggingFace. Serviciile online (fal.ai, MiniMax, Google) cer cheile tale. Instalează-l într-un Blender separat.",
+        "noteEn": "Reviewed the original tin2tin/Pallaidium (the link received, sikkgit/Pallaidium, is a fork identical to a March 2024 version, 454 commits behind). No hidden code and no data sent anywhere outside the services you choose. Caution though: the Install Dependencies button installs a few hundred Python packages, some straight from GitHub repos without a pinned version, and 11 models load with trust_remote_code, i.e. they run code from their HuggingFace repos. Online services (fal.ai, MiniMax, Google) need your own keys. Install it in a separate Blender."
+      }
     }
   ]
 }

@@ -1132,6 +1132,35 @@
       "req": {
         "online": true
       }
+    },
+    {
+      "name": "Pallaidium",
+      "url": "https://github.com/tin2tin/Pallaidium",
+      "openSource": true,
+      "license": "GPL-3.0",
+      "desc": "Addon de Blender pentru AI generativ în editorul video: imagini, video, voce și muzică din text sau imagini, cu modele locale.",
+      "descEn": "A Blender add-on for generative AI in the video editor: images, video, voice and music from text or images, with local models.",
+      "in": [
+        "PNG",
+        "JPG",
+        "MP4"
+      ],
+      "out": [
+        "PNG",
+        "MP4",
+        "WAV"
+      ],
+      "host": "Blender",
+      "req": {
+        "os": [
+          "win",
+          "linux"
+        ],
+        "gpu": "dedicated",
+        "vramMin": 6,
+        "vramRec": 16,
+        "source": "https://github.com/tin2tin/Pallaidium#requirements"
+      }
     }
   ]
 }

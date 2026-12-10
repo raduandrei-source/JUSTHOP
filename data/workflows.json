@@ -355,6 +355,16 @@
       "steps": [
         "asistent-ai"
       ]
+    },
+    {
+      "id": "cod-agent",
+      "group": "Cercetare și automatizare",
+      "groupEn": "Research and automation",
+      "label": "Îmi fac o unealtă sau un script cu un agent AI",
+      "labelEn": "Build my own tool or script with an AI agent",
+      "steps": [
+        "cod-agent"
+      ]
     }
   ],
   "steps": [
@@ -1064,6 +1074,22 @@
       ],
       "out": [
         "MP4"
+      ]
+    },
+    {
+      "id": "cod-agent",
+      "order": 87,
+      "title": "Construiește unealta cu un agent AI",
+      "titleEn": "Build the tool with an AI agent",
+      "text": "Cu Claude Code: lămurești întâi cu agentul ce vrei (întrebări, apoi o specificație scrisă), împarți munca în pași mici, ceri teste și verifici fiecare schimbare înainte s-o păstrezi. Merge pentru scripturi Python, pluginuri sau mici aplicații.",
+      "textEn": "With Claude Code: first get clear with the agent on what you want (questions, then a written spec), split the work into small steps, ask for tests and check every change before keeping it. Works for Python scripts, plugins or small apps.",
+      "software": [
+        "Claude",
+        "Python"
+      ],
+      "in": [],
+      "out": [
+        "PY"
       ]
     }
   ]

@@ -46,6 +46,30 @@
       "manual": true,
       "n": 2,
       "accept": "Da"
+    },
+    {
+      "platform": "YouTube",
+      "title": "How to Actually Code with AI (ft. Matt Pocock)",
+      "url": "https://www.youtube.com/watch?v=mU8WKII1gpk",
+      "author": "NetworkChuck",
+      "authorUrl": "https://www.youtube.com/@NetworkChuck",
+      "min": 123,
+      "views": 930067,
+      "pub": "2026-11-20",
+      "level": "mediu",
+      "cats": [
+        "AI"
+      ],
+      "software": [
+        "Claude"
+      ],
+      "rating": null,
+      "flag": "Sponsorizat (ThreatLocker, Coveron, Bitdefender), cu linkuri afiliate în descriere",
+      "desc": "Discuție de două ore cu Matt Pocock (Total TypeScript, AI Hero) despre cum lucrezi cu agenți AI ca Claude Code fără să strici proiectul: te aliniezi cu agentul înainte să scrie cod, scrii întâi specificația, împarți munca în tichete și subagenți, verifici codul după risc, nu rând cu rând, și construiești teste și bucle de feedback ca să ai încredere în ce produce. Util oricui își face unelte sau scripturi cu AI.",
+      "descEn": "A two-hour conversation with Matt Pocock (Total TypeScript, AI Hero) on working with AI agents like Claude Code without wrecking the project: align with the agent before it writes code, write the spec first, split the work into tickets and sub-agents, review code by risk rather than line by line, and build tests and feedback loops so you can trust what it produces. Useful to anyone building tools or scripts with AI.",
+      "manual": true,
+      "n": 3,
+      "accept": "Da"
     }
   ]
 }

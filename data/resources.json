@@ -1790,6 +1790,26 @@
       "authorUrl": null,
       "added": "2026-12-10",
       "n": 1
+    },
+    {
+      "title": "How To Make Architectural Details In Blender - Arches",
+      "cats": [
+        "VIZ",
+        "MC"
+      ],
+      "software": [
+        "Blender"
+      ],
+      "platform": "YouTube",
+      "level": "intro",
+      "desc": "Tutorial scurt din seria de detalii arhitecturale în Blender: cum modelezi arce, de la profilul de bază la elementul gata de pus într-o fațadă sau într-un interior. Bun ca exercițiu de modelare pentru randări de arhitectură.",
+      "descEn": "A short tutorial from the architectural-details series in Blender: how to model arches, from the basic profile to an element ready for a facade or an interior. A good modelling exercise for architectural renders.",
+      "url": "https://www.youtube.com/watch?v=_niv7HXl4Nw",
+      "author": "Architecture Topics",
+      "authorUrl": "https://www.youtube.com/@architecturetopics",
+      "added": "2026-12-10",
+      "n": 2,
+      "oss": true
     }
   ]
 }

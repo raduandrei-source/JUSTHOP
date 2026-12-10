@@ -74,9 +74,9 @@
     {
       "platform": "Articol",
       "title": "AI Coding Dictionary",
-      "url": "https://github.com/mattpocock/dictionary-of-ai-coding",
+      "url": "https://www.aicodingdictionary.com/",
       "author": "Matt Pocock",
-      "authorUrl": "https://github.com/mattpocock",
+      "authorUrl": "https://www.aihero.dev",
       "min": null,
       "views": null,
       "pub": "2026-11-12",
@@ -86,8 +86,8 @@
       ],
       "software": [],
       "rating": null,
-      "desc": "Dicționar de 72 de termeni din lucrul cu agenți AI, explicați pe înțeles: model, tokeni, fereastră de context, compactare, harness, MCP, subagenți, permisiuni, revizia codului. Bun de ținut deschis când un tutorial de AI folosește jargon necunoscut; e scris pentru programatori, dar termenii sunt aceiași în orice flux cu Claude, ChatGPT sau alți agenți.",
-      "descEn": "A dictionary of 72 terms from working with AI agents, explained in plain English: model, tokens, context window, compaction, harness, MCP, sub-agents, permissions, code review. Handy to keep open when an AI tutorial uses unfamiliar jargon; written for programmers, but the terms are the same in any workflow with Claude, ChatGPT or other agents.",
+      "desc": "Dicționar de 72 de termeni din lucrul cu agenți AI, explicați pe înțeles: model, tokeni, fereastră de context, compactare, harness, MCP, subagenți, permisiuni, revizia codului. Termenii sunt legați într-un graf 3D pe care îl explorezi termen cu termen. Scris de Matt Pocock pentru programatori, dar valabil în orice flux cu Claude, ChatGPT sau alți agenți.",
+      "descEn": "A dictionary of 72 terms from working with AI agents, explained in plain English: model, tokens, context window, compaction, harness, MCP, sub-agents, permissions, code review. The terms are linked in a 3D graph you can explore term by term. Written by Matt Pocock for programmers, but valid in any workflow with Claude, ChatGPT or other agents.",
       "manual": true,
       "n": 4,
       "accept": "Da"

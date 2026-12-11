@@ -1844,6 +1844,24 @@
       "authorUrl": "https://www.aihero.dev",
       "added": "2026-12-10",
       "n": 4
+    },
+    {
+      "title": "Watch me ship a 21,000-line feature with mattpocock/skills",
+      "cats": [
+        "AI"
+      ],
+      "software": [
+        "Claude"
+      ],
+      "platform": "YouTube",
+      "level": "avansat",
+      "desc": "Matt Pocock construiește de la cap la coadă o funcție reală cu agenți AI și skill-urile lui pentru Claude Code: interogarea pe rând a deciziilor (grilling), glosar și decizii scrise, prototipuri comparate, specificație și tichete, implementare lăsată agentului, revizie umană pe bucăți și o retrospectivă la final. Partea practică a metodei din discuția cu NetworkChuck.",
+      "descEn": "Matt Pocock builds a real feature end to end with AI agents and his skills for Claude Code: questioning decisions one at a time (grilling), a glossary and written decisions, compared prototypes, a spec and tickets, implementation left to the agent, human review in pieces and a retro at the end. The hands-on side of the method from the NetworkChuck conversation.",
+      "url": "https://www.youtube.com/watch?v=jVBlkOF8sHk",
+      "author": "Matt Pocock",
+      "authorUrl": "https://www.youtube.com/@mattpocockuk",
+      "added": "2026-12-11",
+      "n": 1
     }
   ]
 }

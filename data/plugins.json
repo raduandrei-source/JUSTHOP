@@ -97,6 +97,29 @@
         "note": "Verificat originalul tin2tin/Pallaidium (linkul primit, sikkgit/Pallaidium, e un fork identic cu o versiune din martie 2024, rămas cu 454 de commituri în urmă). Nu are cod ascuns și nu trimite date nicăieri în afara serviciilor alese de tine. Atenție însă: butonul Install Dependencies instalează câteva sute de pachete Python, unele direct din repo-uri GitHub fără versiune fixată, iar 11 modele se încarcă cu trust_remote_code, adică rulează cod din repo-urile de pe HuggingFace. Serviciile online (fal.ai, MiniMax, Google) cer cheile tale. Instalează-l într-un Blender separat.",
         "noteEn": "Reviewed the original tin2tin/Pallaidium (the link received, sikkgit/Pallaidium, is a fork identical to a March 2024 version, 454 commits behind). No hidden code and no data sent anywhere outside the services you choose. Caution though: the Install Dependencies button installs a few hundred Python packages, some straight from GitHub repos without a pinned version, and 11 models load with trust_remote_code, i.e. they run code from their HuggingFace repos. Online services (fal.ai, MiniMax, Google) need your own keys. Install it in a separate Blender."
       }
+    },
+    {
+      "n": 5,
+      "title": "OpenCAD Studio",
+      "url": "https://www.opencadstudio.com/",
+      "cats": [
+        "BIM",
+        "FAB"
+      ],
+      "software": [
+        "OpenCAD Studio"
+      ],
+      "author": "HakanSeven12",
+      "license": "GPL-3.0",
+      "desc": "Program CAD gratuit și open source, scris în Rust, care deschide și salvează direct fișiere DWG și DXF, fără conversie. Desen 2D cu comenzi ca în AutoCAD (LINE, OFFSET, TRIM, FILLET), layere, blocuri, xref-uri, cote, hașuri, layout-uri și stiluri de plotare; plus modelare 3D cu solide (extrudare, revoluție, loft, operații booleene). Importă IFC (din care face planuri 2D), STEP, OBJ, SVG și LandXML; exportă STL, STEP și PDF. Merge pe Windows, macOS, Linux, Android și direct în browser, fără cont. E în dezvoltare activă, deci păstrează copii ale fișierelor importante.",
+      "descEn": "A free, open-source CAD program written in Rust that opens and saves DWG and DXF files directly, without conversion. 2D drafting with AutoCAD-style commands (LINE, OFFSET, TRIM, FILLET), layers, blocks, xrefs, dimensions, hatches, layouts and plot styles; plus 3D solid modelling (extrude, revolve, loft, Booleans). Imports IFC (turning it into 2D plans), STEP, OBJ, SVG and LandXML; exports STL, STEP and PDF. Runs on Windows, macOS, Linux, Android and straight in the browser, no account needed. It is under active development, so keep copies of important files.",
+      "added": "2026-12-11",
+      "status": "netestat",
+      "security": {
+        "result": "ok",
+        "note": "Verificat codul sursă de pe GitHub (HakanSeven12/OpenCADStudio, versiunea din 11.12.2026). Fără cod ascuns și fără telemetrie. Programul se conectează doar la GitHub: verifică dacă există o versiune nouă (o instalează numai dacă apeși tu), citește discuțiile proiectului pentru pagina de start și descarcă fonturi SHX lipsă. Serverul MCP pentru asistenți AI pornește doar la cerere și ascultă numai pe calculatorul tău. Atenție la pluginuri: din magazinul lui poți instala programe de la terți, care nu rulează izolat, deci adaugă doar depozite în care ai încredere. Versiunea de macOS nu e notarizată de Apple.",
+        "noteEn": "Reviewed the source code on GitHub (HakanSeven12/OpenCADStudio, version of 11 Dec 2026). No hidden code and no telemetry. The program only connects to GitHub: it checks for a new version (installs it only when you click), reads the project's discussions for the start page and downloads missing SHX fonts. The MCP server for AI assistants starts only on request and listens only on your own computer. Mind the plugins: its marketplace can install third-party programs that do not run sandboxed, so add only repositories you trust. The macOS build is not notarised by Apple."
+      }
     }
   ]
 }

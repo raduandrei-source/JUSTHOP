@@ -1161,6 +1161,40 @@
         "vramRec": 16,
         "source": "https://github.com/tin2tin/Pallaidium#requirements"
       }
+    },
+    {
+      "name": "OpenCAD Studio",
+      "url": "https://www.opencadstudio.com/",
+      "openSource": true,
+      "license": "GPL-3.0",
+      "desc": "Program CAD gratuit care deschide și salvează direct DWG și DXF: desen 2D cu comenzi ca în AutoCAD, layout-uri, plus solide 3D. Rulează și în browser. Alternativă gratuită la AutoCAD.",
+      "descEn": "A free CAD program that opens and saves DWG and DXF directly: 2D drafting with AutoCAD-style commands, layouts, plus 3D solids. Also runs in the browser. A free alternative to AutoCAD.",
+      "in": [
+        "DWG",
+        "DXF",
+        "IFC",
+        "STEP",
+        "OBJ",
+        "SVG",
+        "LandXML"
+      ],
+      "out": [
+        "DWG",
+        "DXF",
+        "PDF",
+        "STL",
+        "STEP",
+        "CSV"
+      ],
+      "req": {
+        "os": [
+          "win",
+          "mac",
+          "linux"
+        ],
+        "gpu": "any",
+        "source": "https://www.opencadstudio.com/download/"
+      }
     }
   ]
 }

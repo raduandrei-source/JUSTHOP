@@ -1862,6 +1862,28 @@
       "authorUrl": "https://www.youtube.com/@mattpocockuk",
       "added": "2026-12-11",
       "n": 1
+    },
+    {
+      "title": "Can SolidCraft Reverse-Engineer Any STL?",
+      "cats": [
+        "FAB",
+        "AI"
+      ],
+      "software": [
+        "SolidCraft",
+        "FreeCAD",
+        "Claude"
+      ],
+      "platform": "YouTube",
+      "level": "mediu",
+      "desc": "Poate un agent AI să transforme un STL (o plasă de triunghiuri, bună doar de printat) într-un model CAD editabil? perspektive3D îl pune pe Claude să refacă un ghiveci cu autoudare, întâi în SolidCraft, apoi comparativ în FreeCAD, ambele gratuite și open source. Concluzia: agentul face exact ce i se cere, deci rezultatul depinde de cât de clar descrii piesa, cu cote și ordinea operațiilor.",
+      "descEn": "Can an AI agent turn an STL (a triangle mesh, only good for printing) into an editable CAD model? perspektive3D has Claude rebuild a self-watering planter, first in SolidCraft, then side by side in FreeCAD, both free and open source. The takeaway: the agent does exactly what it is told, so the result depends on how clearly you describe the part, with dimensions and the order of operations.",
+      "url": "https://www.youtube.com/watch?v=byeM8-lbjMM",
+      "author": "perspektive3D",
+      "authorUrl": "https://www.youtube.com/@p3d-intl",
+      "added": "2026-12-13",
+      "n": 1,
+      "oss": true
     }
   ]
 }

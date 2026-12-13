@@ -1195,6 +1195,65 @@
         "gpu": "any",
         "source": "https://www.opencadstudio.com/download/"
       }
+    },
+    {
+      "name": "SolidCraft",
+      "url": "https://solidcraft.io/",
+      "openSource": true,
+      "license": "MIT / Apache-2.0",
+      "desc": "CAD parametric 3D gratuit, pentru piese mecanice: schițe constrânse și istoric de operații editabil. Are server MCP, deci un asistent AI (de ex. Claude) poate construi și măsura piesa. Rulează și în browser.",
+      "descEn": "Free parametric 3D CAD for mechanical parts: constrained sketches and an editable feature history. It has an MCP server, so an AI assistant (e.g. Claude) can build and measure the part. Also runs in the browser.",
+      "in": [
+        "STEP",
+        "STL"
+      ],
+      "out": [
+        "STEP",
+        "STL"
+      ],
+      "req": {
+        "os": [
+          "win",
+          "mac",
+          "linux"
+        ],
+        "gpu": "any",
+        "source": "https://solidcraft.io/download/"
+      }
+    },
+    {
+      "name": "FreeCAD",
+      "url": "https://www.freecad.org/",
+      "openSource": true,
+      "license": "LGPL-2.1",
+      "desc": "Modelator CAD parametric 3D gratuit, cu module pentru piese, desen tehnic, arhitectură și BIM (IFC), mesh-uri și pregătire CNC. Alternativă gratuită la SolidWorks / Fusion.",
+      "descEn": "Free parametric 3D CAD modeller with workbenches for parts, technical drawing, architecture and BIM (IFC), meshes and CNC prep. A free alternative to SolidWorks / Fusion.",
+      "in": [
+        "STEP",
+        "IGES",
+        "STL",
+        "OBJ",
+        "DXF",
+        "IFC"
+      ],
+      "out": [
+        "STEP",
+        "IGES",
+        "STL",
+        "OBJ",
+        "DXF",
+        "IFC",
+        "PDF"
+      ],
+      "req": {
+        "os": [
+          "win",
+          "mac",
+          "linux"
+        ],
+        "gpu": "any",
+        "source": "https://www.freecad.org/downloads.php"
+      }
     }
   ]
 }

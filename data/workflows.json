@@ -227,6 +227,16 @@
       ]
     },
     {
+      "id": "stl-cad",
+      "group": "Fabricație",
+      "label": "Transform un STL într-un model CAD editabil",
+      "labelEn": "Turn an STL into an editable CAD model",
+      "steps": [
+        "stl-cad"
+      ],
+      "groupEn": "Fabrication"
+    },
+    {
       "id": "randare",
       "group": "Vizualizare",
       "groupEn": "Visualization",
@@ -1095,6 +1105,27 @@
       "in": [],
       "out": [
         "PY"
+      ]
+    },
+    {
+      "id": "stl-cad",
+      "order": 53,
+      "title": "Refă STL-ul ca piesă CAD editabilă",
+      "titleEn": "Rebuild the STL as an editable CAD part",
+      "text": "Un STL e doar o plasă de triunghiuri: îl poți printa, dar nu-i poți schimba cotele. Îl refaci ca piesă parametrică în SolidCraft sau FreeCAD, de mână sau cu un agent AI (Claude conectat la SolidCraft prin MCP). Agentul face exact ce îi spui, deci descrie-i piesa cu cote și ordinea operațiilor, apoi verifică măsurile. Exportă STEP pentru editare și STL pentru imprimare.",
+      "textEn": "An STL is just a triangle mesh: you can print it but not change its dimensions. Rebuild it as a parametric part in SolidCraft or FreeCAD, by hand or with an AI agent (Claude connected to SolidCraft over MCP). The agent does exactly what you say, so describe the part with dimensions and the order of operations, then check the measurements. Export STEP for editing and STL for printing.",
+      "software": [
+        "SolidCraft",
+        "FreeCAD",
+        "Claude"
+      ],
+      "in": [
+        "STL",
+        "OBJ"
+      ],
+      "out": [
+        "STEP",
+        "STL"
       ]
     }
   ]

@@ -23,7 +23,8 @@
       "descEn": "A free, open-source web app from CNC Kitchen for measuring 3D scans right in the browser, with nothing to install. Fit spheres, cylinders and planes to the scan and dimension between them, compare the scan with the CAD model on a deviation map, check wall thickness and cut sections you export as DXF or SVG at 1:1. It can also rebuild the scan as a STEP solid. Reads STL, PLY, OBJ, 3MF, GLB and STEP; files stay on your computer.",
       "manual": true,
       "n": 1,
-      "accept": "Da"
+      "accept": "Nu",
+      "removed": true
     }
   ]
 }

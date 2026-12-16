@@ -120,6 +120,28 @@
         "note": "Verificat codul sursă de pe GitHub (HakanSeven12/OpenCADStudio, versiunea din 11.12.2026). Fără cod ascuns și fără telemetrie. Programul se conectează doar la GitHub: verifică dacă există o versiune nouă (o instalează numai dacă apeși tu), citește discuțiile proiectului pentru pagina de start și descarcă fonturi SHX lipsă. Serverul MCP pentru asistenți AI pornește doar la cerere și ascultă numai pe calculatorul tău. Atenție la pluginuri: din magazinul lui poți instala programe de la terți, care nu rulează izolat, deci adaugă doar depozite în care ai încredere. Versiunea de macOS nu e notarizată de Apple.",
         "noteEn": "Reviewed the source code on GitHub (HakanSeven12/OpenCADStudio, version of 11 Dec 2026). No hidden code and no telemetry. The program only connects to GitHub: it checks for a new version (installs it only when you click), reads the project's discussions for the start page and downloads missing SHX fonts. The MCP server for AI assistants starts only on request and listens only on your own computer. Mind the plugins: its marketplace can install third-party programs that do not run sandboxed, so add only repositories you trust. The macOS build is not notarised by Apple."
       }
+    },
+    {
+      "n": 6,
+      "title": "ScanRuler",
+      "url": "https://scanruler.com/",
+      "cats": [
+        "FAB"
+      ],
+      "software": [
+        "ScanRuler"
+      ],
+      "author": "CNC Kitchen",
+      "license": "AGPL-3.0",
+      "desc": "Aplicație web gratuită și open source de la CNC Kitchen pentru măsurarea scanărilor 3D, direct în browser, fără instalare și fără cont. Potrivești sfere, cilindri și plane pe scanare și cotezi între ele (cu toleranțe și GD&T), compari scanarea cu modelul CAD pe o hartă de abateri, vezi grosimea pereților și tai secțiuni pe care le exporți ca DXF sau SVG la 1:1. Poate reface scanarea ca solid STEP. Citește STL, PLY, OBJ, 3MF, GLB și STEP; poate fi condusă și de un agent AI prin MCP.",
+      "descEn": "A free, open-source web app from CNC Kitchen for measuring 3D scans right in the browser, with nothing to install and no account. Fit spheres, cylinders and planes to the scan and dimension between them (with tolerances and GD&T), compare the scan with the CAD model on a deviation map, check wall thickness and cut sections you export as DXF or SVG at 1:1. It can also rebuild the scan as a STEP solid. Reads STL, PLY, OBJ, 3MF, GLB and STEP; an AI agent can drive it over MCP.",
+      "added": "2026-12-16",
+      "status": "netestat",
+      "security": {
+        "result": "ok",
+        "note": "Verificat codul sursă de pe GitHub (CNCKitchen/scanruler, versiunea din 16.12.2026). Fără cookie-uri, analytics sau alt cod de urmărire. Scanările se procesează în browser și nu pleacă de pe calculator; aplicația descarcă ceva doar când ceri scanarea de exemplu sau deschizi un fișier dintr-un link. Serverul MCP opțional (pentru agenți AI, instalat prin npm) ascultă numai pe calculatorul tău și acceptă doar pagina scanruler.com, dar se actualizează singur din npm o dată pe zi; oprești asta cu --no-update.",
+        "noteEn": "Reviewed the source code on GitHub (CNCKitchen/scanruler, version of 16 Dec 2026). No cookies, analytics or other tracking code. Scans are processed in the browser and never leave your computer; the app only downloads something when you ask for the sample scan or open a file from a link. The optional MCP server (for AI agents, installed via npm) listens only on your own computer and accepts only the scanruler.com page, but it updates itself from npm once a day; turn that off with --no-update."
+      }
     }
   ]
 }

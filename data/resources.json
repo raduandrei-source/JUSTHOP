@@ -1884,6 +1884,26 @@
       "added": "2026-12-13",
       "n": 1,
       "oss": true
+    },
+    {
+      "title": "3D Scanning Will Never Be the Same Again! (feat. Elegoo M1 Ultra)",
+      "cats": [
+        "FAB",
+        "AI"
+      ],
+      "software": [
+        "ScanRuler"
+      ],
+      "platform": "YouTube",
+      "level": "mediu",
+      "desc": "Stefan Hermann (CNC Kitchen) își prezintă ScanRuler, aplicația lui gratuită și open source pentru scanări 3D, pe piese scanate cu un Elegoo M1 Ultra. Arată măsurarea cu forme potrivite pe scanare, harta de abateri față de CAD, analiza grosimii pereților, repararea unei carcase sparte și refacerea manuală a unei piese ca model CAD. În a doua parte, un agent AI conectat prin MCP analizează scanarea, repară piese și proiectează singur piese noi; spune și unde se oprește.",
+      "descEn": "Stefan Hermann (CNC Kitchen) presents ScanRuler, his free and open-source app for 3D scans, on parts scanned with an Elegoo M1 Ultra. He shows measuring with shapes fitted to the scan, the deviation map against CAD, wall-thickness analysis, repairing a broken housing and manually rebuilding a part as a CAD model. In the second half, an AI agent connected over MCP analyses the scan, repairs parts and designs new ones on its own; he also shows where it stops.",
+      "url": "https://www.youtube.com/watch?v=meBi616y1mg",
+      "author": "CNC Kitchen",
+      "authorUrl": "https://www.youtube.com/@CNCKitchen",
+      "added": "2026-12-16",
+      "n": 2,
+      "oss": true
     }
   ]
 }

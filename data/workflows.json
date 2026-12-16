@@ -237,6 +237,16 @@
       "groupEn": "Fabrication"
     },
     {
+      "id": "scan-masurare",
+      "group": "Fabricație",
+      "groupEn": "Fabrication",
+      "label": "Măsor o piesă scanată 3D și o compar cu modelul CAD",
+      "labelEn": "Measure a 3D-scanned part and compare it with the CAD model",
+      "steps": [
+        "scan-masurare"
+      ]
+    },
+    {
       "id": "randare",
       "group": "Vizualizare",
       "groupEn": "Visualization",
@@ -1112,20 +1122,46 @@
       "order": 53,
       "title": "Refă STL-ul ca piesă CAD editabilă",
       "titleEn": "Rebuild the STL as an editable CAD part",
-      "text": "Un STL e doar o plasă de triunghiuri: îl poți printa, dar nu-i poți schimba cotele. Îl refaci ca piesă parametrică în SolidCraft sau FreeCAD, de mână sau cu un agent AI (Claude conectat la SolidCraft prin MCP). Agentul face exact ce îi spui, deci descrie-i piesa cu cote și ordinea operațiilor, apoi verifică măsurile. Exportă STEP pentru editare și STL pentru imprimare.",
-      "textEn": "An STL is just a triangle mesh: you can print it but not change its dimensions. Rebuild it as a parametric part in SolidCraft or FreeCAD, by hand or with an AI agent (Claude connected to SolidCraft over MCP). The agent does exactly what you say, so describe the part with dimensions and the order of operations, then check the measurements. Export STEP for editing and STL for printing.",
+      "text": "Un STL e doar o plasă de triunghiuri: îl poți printa, dar nu-i poți schimba cotele. Îl refaci ca piesă parametrică în SolidCraft sau FreeCAD, de mână sau cu un agent AI (Claude conectat la SolidCraft prin MCP). Agentul face exact ce îi spui, deci descrie-i piesa cu cote și ordinea operațiilor, apoi verifică măsurile. Și ScanRuler poate face din scanare un solid STEP, în spațiul Reverse engineer. Exportă STEP pentru editare și STL pentru imprimare.",
+      "textEn": "An STL is just a triangle mesh: you can print it but not change its dimensions. Rebuild it as a parametric part in SolidCraft or FreeCAD, by hand or with an AI agent (Claude connected to SolidCraft over MCP). The agent does exactly what you say, so describe the part with dimensions and the order of operations, then check the measurements. ScanRuler can also turn the scan into a STEP solid, in its Reverse engineer workspace. Export STEP for editing and STL for printing.",
       "software": [
         "SolidCraft",
         "FreeCAD",
+        "ScanRuler",
         "Claude"
       ],
       "in": [
         "STL",
-        "OBJ"
+        "OBJ",
+        "PLY"
       ],
       "out": [
         "STEP",
         "STL"
+      ]
+    },
+    {
+      "id": "scan-masurare",
+      "order": 54,
+      "title": "Măsoară scanarea și compar-o cu modelul",
+      "titleEn": "Measure the scan and compare it with the model",
+      "text": "Deschizi scanarea (STL, PLY, OBJ) în ScanRuler, direct în browser. Potrivești sfere, cilindri și plane pe ea și cotezi între ele, apoi încarci modelul CAD și vezi pe o hartă de culori unde piesa iese mai mare sau mai mică. Secțiunile le exporți ca DXF sau SVG la 1:1, cotele ca CSV.",
+      "textEn": "Open the scan (STL, PLY, OBJ) in ScanRuler, right in the browser. Fit spheres, cylinders and planes to it and dimension between them, then load the CAD model and see on a colour map where the part comes out larger or smaller. Export sections as DXF or SVG at 1:1, dimensions as CSV.",
+      "software": [
+        "ScanRuler"
+      ],
+      "in": [
+        "STL",
+        "PLY",
+        "OBJ",
+        "3MF",
+        "STEP"
+      ],
+      "out": [
+        "DXF",
+        "SVG",
+        "CSV",
+        "STEP"
       ]
     }
   ]

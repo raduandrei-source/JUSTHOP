@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-16",
+  "candidates": [
+    {
+      "platform": "Articol",
+      "title": "ScanRuler by CNC Kitchen",
+      "url": "https://scanruler.com/",
+      "author": "CNC Kitchen",
+      "authorUrl": "https://www.cnckitchen.com/",
+      "min": null,
+      "views": null,
+      "pub": null,
+      "level": "mediu",
+      "cats": [
+        "FAB"
+      ],
+      "software": [
+        "ScanRuler"
+      ],
+      "rating": null,
+      "oss": true,
+      "desc": "Aplicație web gratuită și open source de la CNC Kitchen pentru măsurarea scanărilor 3D, direct în browser, fără instalare. Potrivești sfere, cilindri și plane pe scanare și cotezi între ele, compari scanarea cu modelul CAD pe o hartă de abateri, vezi grosimea pereților și tai secțiuni pe care le exporți ca DXF sau SVG la 1:1. Poate reface scanarea ca solid STEP. Citește STL, PLY, OBJ, 3MF, GLB și STEP; fișierele rămân pe calculatorul tău.",
+      "descEn": "A free, open-source web app from CNC Kitchen for measuring 3D scans right in the browser, with nothing to install. Fit spheres, cylinders and planes to the scan and dimension between them, compare the scan with the CAD model on a deviation map, check wall thickness and cut sections you export as DXF or SVG at 1:1. It can also rebuild the scan as a STEP solid. Reads STL, PLY, OBJ, 3MF, GLB and STEP; files stay on your computer.",
+      "manual": true,
+      "n": 1,
+      "accept": "Da"
+    }
+  ]
+}

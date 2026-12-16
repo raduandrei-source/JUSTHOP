@@ -1254,6 +1254,45 @@
         "gpu": "any",
         "source": "https://www.freecad.org/downloads.php"
       }
+    },
+    {
+      "name": "ScanRuler",
+      "url": "https://scanruler.com/",
+      "openSource": true,
+      "license": "AGPL-3.0",
+      "desc": "Aplicație web de la CNC Kitchen pentru măsurarea scanărilor 3D: forme potrivite pe scanare, cote și toleranțe, abateri față de CAD, grosimi de perete, secțiuni. Rulează în browser, fișierele nu pleacă de pe calculator.",
+      "descEn": "A CNC Kitchen web app for measuring 3D scans: shapes fitted to the scan, dimensions and tolerances, deviation from CAD, wall thickness, sections. Runs in the browser; files never leave your computer.",
+      "in": [
+        "STL",
+        "PLY",
+        "OBJ",
+        "3MF",
+        "GLB",
+        "STEP",
+        "PNG",
+        "JPG",
+        "PDF"
+      ],
+      "out": [
+        "STEP",
+        "STL",
+        "3MF",
+        "PLY",
+        "XYZ",
+        "DXF",
+        "SVG",
+        "CSV"
+      ],
+      "req": {
+        "os": [
+          "win",
+          "mac",
+          "linux"
+        ],
+        "gpu": "any",
+        "online": true,
+        "source": "https://github.com/CNCKitchen/scanruler"
+      }
     }
   ]
 }

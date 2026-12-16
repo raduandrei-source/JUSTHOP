@@ -51,6 +51,31 @@
       "manual": true,
       "n": 2,
       "accept": "Da"
+    },
+    {
+      "platform": "YouTube",
+      "title": "Almost Nobody Uses This Slicer Setting - But It Can Make Walls MUCH Cleaner",
+      "url": "https://www.youtube.com/watch?v=vPfoNLJc9ZU",
+      "author": "Factorian Designs",
+      "authorUrl": "https://www.youtube.com/@Factorian_Designs",
+      "min": 12,
+      "views": 760419,
+      "pub": "2026-09-16",
+      "level": "mediu",
+      "cats": [
+        "FAB"
+      ],
+      "software": [
+        "Orca Slicer"
+      ],
+      "rating": null,
+      "oss": true,
+      "desc": "Pereți mai curați la imprimarea 3D din trei setări de slicer pe care puțini le ating: rezoluția de feliere, raza de închidere a golurilor și arc fitting. Factorian Designs arată de unde vin liniile și cocoloașele de pe pereți (un STL prea fin sau prea grosier), de ce e mai bine să imporți STEP decât STL și ce valori să alegi pentru imprimanta ta. Lucrează în Orca Slicer, dar setările există și în Bambu Studio, PrusaSlicer și Cura; util pentru machete.",
+      "descEn": "Cleaner 3D-printed walls from three slicer settings few people touch: slicing resolution, slice gap closing radius and arc fitting. Factorian Designs shows where the lines and blobs on walls come from (an STL that is too fine or too coarse), why importing STEP beats STL and which values to pick for your printer. He works in Orca Slicer, but the settings also exist in Bambu Studio, PrusaSlicer and Cura; handy for architectural models.",
+      "flag": "Sponsorizat de PCBWay (cu cod de reducere), cu linkuri afiliate în descriere",
+      "manual": true,
+      "n": 3,
+      "accept": "Da"
     }
   ]
 }

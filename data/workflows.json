@@ -247,6 +247,16 @@
       ]
     },
     {
+      "id": "imprimare-3d",
+      "group": "Fabricație",
+      "groupEn": "Fabrication",
+      "label": "Printez 3D o machetă sau o piesă",
+      "labelEn": "3D-print a model or a part",
+      "steps": [
+        "imprimare-3d"
+      ]
+    },
+    {
       "id": "randare",
       "group": "Vizualizare",
       "groupEn": "Visualization",
@@ -1162,6 +1172,26 @@
         "SVG",
         "CSV",
         "STEP"
+      ]
+    },
+    {
+      "id": "imprimare-3d",
+      "order": 56,
+      "title": "Feliază și printează",
+      "titleEn": "Slice and print",
+      "text": "Deschizi modelul în Orca Slicer, de preferat ca STEP sau 3MF: un STL prea fin sau prea grosier lasă linii și cocoloașe pe pereți. Pentru machete contează rezoluția de feliere, grosimea pereților față de diametrul duzei și orientarea pe platou. Rezultatul e G-code pentru imprimantă.",
+      "textEn": "Open the model in Orca Slicer, preferably as STEP or 3MF: an STL that is too fine or too coarse leaves lines and blobs on the walls. For architectural models what matters is slicing resolution, wall thickness against the nozzle diameter and the orientation on the bed. The result is G-code for the printer.",
+      "software": [
+        "Orca Slicer"
+      ],
+      "in": [
+        "STEP",
+        "3MF",
+        "STL",
+        "OBJ"
+      ],
+      "out": [
+        "G-code"
       ]
     }
   ]

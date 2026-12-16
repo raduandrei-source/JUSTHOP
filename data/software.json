@@ -1293,6 +1293,33 @@
         "online": true,
         "source": "https://github.com/CNCKitchen/scanruler"
       }
+    },
+    {
+      "name": "Orca Slicer",
+      "url": "https://www.orcaslicer.com/",
+      "openSource": true,
+      "license": "AGPL-3.0",
+      "desc": "Slicer gratuit pentru imprimante 3D cu filament (Bambu Lab, Prusa, Creality, Voron și altele): transformă modelul în G-code, cu calibrări incluse. Alternativă open source la Bambu Studio și PrusaSlicer.",
+      "descEn": "A free slicer for filament 3D printers (Bambu Lab, Prusa, Creality, Voron and others): turns the model into G-code, with built-in calibrations. An open-source alternative to Bambu Studio and PrusaSlicer.",
+      "in": [
+        "STL",
+        "STEP",
+        "3MF",
+        "OBJ"
+      ],
+      "out": [
+        "G-code",
+        "3MF"
+      ],
+      "req": {
+        "os": [
+          "win",
+          "mac",
+          "linux"
+        ],
+        "gpu": "any",
+        "source": "https://github.com/SoftFever/OrcaSlicer"
+      }
     }
   ]
 }
